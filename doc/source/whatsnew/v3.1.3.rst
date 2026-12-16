@@ -21,6 +21,7 @@ Fixed regressions
 - Fixed regression in :meth:`Series.str.extract` with ``expand=False`` and an optional
   capture group on the Python-backed ``str`` dtype, where :meth:`Series.isna` and
   operations relying on it raised ``ValueError`` (:issue:`72636`)
+- Fixed regression when calling :func:`numpy.all` and :func:`numpy.any` on PyArrow-backed arrays (such as the default ``str`` dtype, or ``bool[pyarrow]``) incorrectly raising a ``TypeError`` (:issue:`72444`)
 
 .. ---------------------------------------------------------------------------
 .. _whatsnew_313.bugs:
